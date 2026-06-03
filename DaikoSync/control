@@ -1,0 +1,9 @@
+Package: com.daiko.daikosync
+Name: DaikoSync
+Depends: mobilesubstrate | libhooker-jailed
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Battle Cats save editor via transfer code
+Maintainer: DaikoSync
+Author: DaikoSync
+Section: Tweaks

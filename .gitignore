@@ -1,0 +1,13 @@
+*.dSYM
+*.o
+*.d
+*.dylib
+*.deb
+*.ipa
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.theos/
+obj/
+packages/
